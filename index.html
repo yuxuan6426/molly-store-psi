@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>茉莉奶白门店月结助手 · molly-store-psi</title>
+  <meta name="description" content="把每个月散乱的订货单、系统盘点单和营收表放进同一个文件夹，对 WorkBuddy 说一句话，旁边立刻产出可以直接发给财务的成套报表——遇到新品问你一次，下个月就自己记住了。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">AI-NATIVE</span>
+        <span>molly-store-psi</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#story" data-i18n="nav_story">门店故事</a>
+        <a href="#blueprint" data-i18n="nav_flow">一图看懂</a>
+        <a href="#prompts" data-i18n="nav_prompt">一句话接入</a>
+        <a href="#compare" data-i18n="nav_compare">以前 vs 现在</a>
+        <a href="#evolution" data-i18n="nav_evolve">越用越懂</a>
+        <a href="#family" data-i18n="nav_family">三店家族</a>
+      </nav>
+      <div class="controls">
+        <button class="btn-chip" id="lang-toggle" type="button" aria-label="Toggle language">EN</button>
+        <button class="btn-chip" id="theme-toggle" type="button" aria-label="Toggle theme">DARK</button>
+        <a class="btn-chip" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener" data-i18n="btn_repo">GitHub 仓库</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="story">
+      <div class="container">
+        <div class="frame frame-accent hero-card">
+          <div class="sheet-meta">
+            <span data-i18n="sheet_meta_left">真实商业门店开源实践 · 01 · 开源免费 · Apache-2.0</span>
+            <span class="sheet-pill" data-i18n="sheet_pill">零隐私数据 · 本地离线可用</span>
+          </div>
+          <h1 data-i18n="hero_title">茉莉奶白门店月结助手</h1>
+          <p class="hero-lead" data-i18n="hero_lead">把每个月散乱的订货单、系统盘点单和营收表放进同一个文件夹，对 WorkBuddy 说一句话，旁边立刻产出可以直接发给财务的成套报表——遇到新品问你一次，下个月就自己记住了。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#prompts" data-i18n="cta_prompt">复制 WorkBuddy 一句话接入词</a>
+            <a class="btn-secondary" href="#blueprint" data-i18n="cta_flow">一图看懂怎么用</a>
+            <a class="btn-secondary" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener" data-i18n="cta_source">打开 GitHub 仓库</a>
+          </div>
+          <div class="io-strip">
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="io1_tag">第 1 步</div>
+              <div class="io-title" data-i18n="io1_title">把当月资料放进一个文件夹</div>
+              <p class="io-desc" data-i18n="io1_desc">把订货单、盘点表、营收表原样放进文件夹（如 D:\门店月报\2026年12月茉莉奶白），不用改格式。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="io2_tag">第 2 步</div>
+              <div class="io-title" data-i18n="io2_title">旁边目录直接拿财务成品</div>
+              <p class="io-desc" data-i18n="io2_desc">几分钟后自动生成 D:\门店月报\2026年12月茉莉奶白_产出，成套活公式财务表和核对清单一次齐备。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="io3_tag">第 3 步</div>
+              <div class="io-title" data-i18n="io3_title">点个头确认，下个月更省心</div>
+              <p class="io-desc" data-i18n="io3_desc">遇到新品或改价，在聊天里确认一次，系统就会记住你的习惯，越用越轻松。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="blueprint">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="arch_kicker">02 · 一图看懂全流程</div>
+          <h2 data-i18n="arch_title">从零散表格到发财务成品，每一步清清楚楚</h2>
+        </div>
+        <div class="frame frame-accent figure-wrap">
+          <img id="arch-img" src="assets/architecture-zh-light.svg" alt="茉莉奶白门店月结助手 流程蓝图">
+          <div class="figure-bar">
+            <span data-i18n="arch_caption">纯矢量高清流程图（自动跟随语言与深浅色主题切换）</span>
+            <a id="arch-link" class="btn-chip" href="assets/architecture-zh-light.svg" target="_blank" rel="noopener" data-i18n="arch_open">新窗口查看高清原图 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="prompts">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="prompt_kicker">03 · WORKBUDDY 一句话工作台</div>
+          <h2 data-i18n="prompt_title">像跟同事说话一样，把繁琐月结交给 AI</h2>
+        </div>
+        <div class="frame frame-accent prompt-bay">
+          <div class="tab-row" role="tablist">
+            <button class="tab-btn active" type="button" data-prompt-tab="onboard" data-i18n="tab_onboard">1. 首次一句接入</button>
+            <button class="tab-btn" type="button" data-prompt-tab="monthly" data-i18n="tab_monthly">2. 每月一句出表</button>
+            <button class="tab-btn" type="button" data-prompt-tab="evolve" data-i18n="tab_evolve">3. 一句记住经验</button>
+          </div>
+          <p class="prompt-meta" id="prompt-meta">第一次用时发这一句：AI 会自动下载到固定目录并配置好，以后永久可用。</p>
+          <div class="prompt-box" id="prompt-text">请帮我把 https://github.com/yuxuan6426/molly-store-psi.git 安装到我电脑的固定永久目录 D:\ASC\suites\molly-store-psi（Mac 或 Linux 请放到 ~/ASC/suites/molly-store-psi），按仓库里的说明完成初始化并绑定到我的技能列表，准备好之后告诉我。</div>
+          <div class="prompt-footer">
+            <button class="btn-primary" id="copy-prompt" type="button" data-i18n="btn_copy">复制这句话</button>
+            <span class="copy-status" id="copy-status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="cmp_kicker">04 · 真实门店前后对比</div>
+          <h2 data-i18n="cmp_title">省下的不只是半天加班，更是每个月提心吊胆的对账焦虑</h2>
+        </div>
+        <div class="grid-2" style="margin-bottom: 16px;">
+          <div class="frame card compare-before">
+            <h3 data-i18n="before_h">以前：月底 25 号的手忙脚乱</h3>
+            <ul class="compare-list">
+            <li data-i18n="b0">几十张零散订货单手动拼表，同类货品和退单极易漏看或算重</li>
+            <li data-i18n="b1">9 位商品编码一进表格就丢前导零，整列对账全断开、只能逐条肉眼核</li>
+            <li data-i18n="b2">7 张财务表跨表联动脆弱，一不小心删错一行或漏算水费就对不上账</li>
+            <li data-i18n="b3">每个月上新饮品原料、换新包装，下个月还要一遍遍重复分类</li>
+            </ul>
+          </div>
+          <div class="frame card compare-after">
+            <h3 data-i18n="after_h">现在：放进目录，喝杯茶直接拿表</h3>
+            <ul class="compare-list">
+            <li data-i18n="a0">所有当月资料直接放进一个文件夹，一句话在同级目录直接拿成品发财务</li>
+            <li data-i18n="a1">系统自动按真实下单日期切账、牢牢守住前导零编码，并自动接上上月期末</li>
+            <li data-i18n="a2">7 张财务工作表公式全活、修改任何数字自动联动重算，附带清晰核对清单</li>
+            <li data-i18n="a3">遇上新品 AI 先在对话里问你一句，你点个头确认，下个月起自动归类不再打扰</li>
+            </ul>
+          </div>
+        </div>
+        <div class="frame card">
+          <h3 data-i18n="deliv_h" style="margin-bottom: 14px;">旁边的产出文件夹里，你会直接拿到什么</h3>
+          <div class="deliverable-grid">
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d0_n">月报表 & 汇总</div>
+            <p class="deliverable-desc" data-i18n="d0_d">当月营收、成本、费用暂估与毛利一目了然，各类物资期初、购进、领用、期末自动联动汇总</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d1_n">食品类 & 物耗类主台账</div>
+            <p class="deliverable-desc" data-i18n="d1_d">食品原料与包装耗材清清楚楚分账，牢牢守住 9 位编码前导零，盘点新增货品自动补齐</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d2_n">物料盘点结果</div>
+            <p class="deliverable-desc" data-i18n="d2_d">自动识别并去重系统导出的盘点副本，作为期末实盘数量与金额的统一基准</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d3_n">物料入库-食品 & 物耗</div>
+            <p class="deliverable-desc" data-i18n="d3_d">按真实下单日期合并同类项并干净拆成两张入库表，配送物流费单独列明不漏算</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d4_n">订货对账 + 店长简版 + 核对清单</div>
+            <p class="deliverable-desc" data-i18n="d4_d">额外附上完整订货合并明细方便抽查、4 页店长汇报简版，以及新品与差异核对说明</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="evolution">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="evolve_kicker">05 · 从第 1 天到第 6 个月</div>
+          <h2 data-i18n="evolve_title">它不是冷冰冰的脚本，而是越用越懂门店的搭档</h2>
+        </div>
+        <div class="grid-3">
+          <div class="frame frame-accent card"><h3 data-i18n="t0_t">第 1 天 · 一句话装好</h3><p data-i18n="t0_d">在 WorkBuddy 里发一句话，AI 自动把技能装进固定目录并配置就绪，全程不用敲黑框命令。</p></div>
+          <div class="frame card"><h3 data-i18n="t1_t">第 1 个月 · 准点下班交表</h3><p data-i18n="t1_d">把本月订货单、盘点表和营收表放进同一个文件夹，几分钟拿到成套财务表；顺手确认两三个新品归类。</p></div>
+          <div class="frame card"><h3 data-i18n="t2_t">第 6 个月 · 越来越像老员工</h3><p data-i18n="t2_d">店里常卖原料与季节包装早已记熟，月底只剩“丢文件夹 → 看一眼汇总 → 发财务”三步。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="family">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="family_kicker">06 · 三店独立开源家族</div>
+          <h2 data-i18n="family_title">一店一仓库，各按自己的节奏越用越聪明</h2>
+        </div>
+        <div class="grid-3">
+        <a class="frame family-card current" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener">
+          <div class="family-slug">molly-store-psi</div>
+          <h3 data-i18n="f_molly_t" style="margin:0;">茉莉奶白门店月结助手</h3>
+          <p data-i18n="f_molly_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">理清散乱订货单、护住 9 位前导零编码，一句话出 7 张联动财务表</p>
+        </a>
+        <a class="frame family-card" href="https://github.com/yuxuan6426/paris-baguette-psi" target="_blank" rel="noopener">
+          <div class="family-slug">paris-baguette-psi</div>
+          <h3 data-i18n="f_pb_t" style="margin:0;">巴黎贝甜门店月结助手</h3>
+          <p data-i18n="f_pb_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">守住 26 日~25 日跨月账期，同日挂账一分不漏、食品物耗双盘点自动合表</p>
+        </a>
+        <a class="frame family-card" href="https://github.com/yuxuan6426/fandeng-bookstore-psi" target="_blank" rel="noopener">
+          <div class="family-slug">fandeng-bookstore-psi</div>
+          <h3 data-i18n="f_fd_t" style="margin:0;">樊登书店（书野）月结助手</h3>
+          <p data-i18n="f_fd_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">AI 先涂黄收银错价，店员只改关键几行，放回目录自动定稿并记住改价经验</p>
+        </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_left">© 2026 缪雨轩 (yuxuan6426) · Apache-2.0 开源 · 仅分享业务技能与方法，零企业私有数据</span>
+      <span data-i18n="footer_right">真实商业门店 AI-Native 最佳实践</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
