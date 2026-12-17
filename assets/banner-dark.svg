@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#162033" stroke-width="1"/>
+    </pattern>
+    <marker id="b-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E2E8F0"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="300" fill="#0B1120"/>
+  <rect x="16" y="16" width="1168" height="268" fill="url(#swiss-grid)" stroke="#E2E8F0" stroke-width="1.8"/>
+  <path d="M 16 34 L 16 16 L 34 16" fill="none" stroke="#F97316" stroke-width="3"/>
+  <path d="M 1166 16 L 1184 16 L 1184 34" fill="none" stroke="#F97316" stroke-width="3"/>
+  <path d="M 16 266 L 16 284 L 34 284" fill="none" stroke="#F97316" stroke-width="3"/>
+  <path d="M 1166 284 L 1184 284 L 1184 266" fill="none" stroke="#F97316" stroke-width="3"/>
+
+  <rect x="44" y="42" width="292" height="24" fill="#F8FAFC"/>
+  <text x="56" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0B1120">真实商业门店 AI-NATIVE 开源实践 · ASC 2.0</text>
+
+  <text x="1156" y="58" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#94A3B8">APACHE-2.0 · WORKBUDDY READY · ZERO STORE DATA</text>
+
+  <text x="44" y="114" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="36" font-weight="700" fill="#F8FAFC">molly-store-psi</text>
+  <text x="44" y="146" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">茉莉奶白门店月结助手 · 丢进一个文件夹，把月底对账从半天缩到几分钟</text>
+  <text x="44" y="170" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" fill="#94A3B8">Tea-Chain Monthly Close Assistant · One Folder In, Finance-Ready Workbook Out</text>
+
+  <rect x="44" y="194" width="340" height="56" fill="#0F1B2E" stroke="#E2E8F0" stroke-width="1.5"/><text x="214" y="227" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">1. 资料放进一个文件夹</text><line x1="384" y1="222" x2="418" y2="222" stroke="#E2E8F0" stroke-width="1.8" marker-end="url(#b-arrow)"/><rect x="424" y="194" width="340" height="56" fill="#0F1B2E" stroke="#E2E8F0" stroke-width="1.5"/><text x="594" y="227" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">2. 告诉 WorkBuddy 开始算</text><line x1="764" y1="222" x2="798" y2="222" stroke="#E2E8F0" stroke-width="1.8" marker-end="url(#b-arrow)"/><rect x="804" y="194" width="340" height="56" fill="#2A1508" stroke="#F97316" stroke-width="1.5"/><text x="974" y="227" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F97316">3. 旁边目录直接拿表发财务</text>
+</svg>
