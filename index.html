@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>茉莉奶白月结 Skill · molly-store-psi</title>
+  <meta name="description" content="把茶饮门店零散订货单拆分为食品原料与包装耗材，守住 9 位编码前导零，自动核对配送费、盘点差异与跨月结存。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-anchor" aria-hidden="true"></span>
+        <span>molly-store-psi</span>
+        <span class="brand-badge" data-i18n="edition_badge">SKILL 套件</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workflow" data-i18n="nav_flow">业务流程</a>
+        <a href="#prompts" data-i18n="nav_prompt">AI 接入</a>
+        <a href="#compare" data-i18n="nav_compare">价值对照</a>
+        <a href="#dual" data-i18n="nav_dual">双形态与三店</a>
+      </nav>
+      <div class="controls">
+        <button class="btn-chip" id="lang-toggle" type="button" aria-label="Toggle language">EN</button>
+        <button class="btn-chip" id="theme-toggle" type="button" aria-label="Toggle theme">DARK</button>
+        <a class="btn-chip" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener" data-i18n="btn_repo">GitHub 仓库</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="frame frame-accent hero-card">
+          <div class="sheet-meta">
+            <span data-i18n="meta_left">茶饮门店月结 · 命令行与 AI 助手套件 · APACHE-2.0</span>
+            <span class="sheet-pill" data-i18n="meta_pill">自然月账期</span>
+          </div>
+          <div class="cover-wrap">
+            <img id="cover-img" src="assets/cover-zh-light.svg" alt="茉莉奶白月结 Skill">
+          </div>
+          <h1 data-i18n="hero_h1">茉莉奶白月结 Skill</h1>
+          <p class="hero-lead" data-i18n="hero_lead">把茶饮门店零散的订货单拆分为食品原料与包装耗材，守住 9 位编码前导零，自动核对配送费、盘点差异与跨月结存。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#prompts" data-i18n="cta_primary">复制 AI 助手接入指令</a>
+            <a class="btn-secondary" href="#workflow" data-i18n="cta_flow">查看业务流程</a>
+            <a class="btn-secondary" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener" data-i18n="cta_repo">打开 GitHub 仓库</a>
+          </div>
+          <div class="io-strip">
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s1_tag">STEP 01</div>
+              <div class="io-title" data-i18n="s1_t">归集当月资料</div>
+              <p class="io-desc" data-i18n="s1_d">订货单（ZIP 或 Excel）、系统盘点表、日营收与可选的上期财务表，放入独立目录。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s2_tag">STEP 02</div>
+              <div class="io-title" data-i18n="s2_t">分账与异常核对</div>
+              <p class="io-desc" data-i18n="s2_d">按订单日期切期，区分食品与物耗，标出配送费、盘点差异与未分类项。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s3_tag">STEP 03</div>
+              <div class="io-title" data-i18n="s3_t">输出联动月报</div>
+              <p class="io-desc" data-i18n="s3_d">在同级「_产出」目录生成 7 张联动公式工作表、简报与差异说明，原件不动。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="flow_k">01 · 业务流程图</div>
+          <h2 data-i18n="flow_h">从零散单据到可复核的财务月报</h2>
+        </div>
+        <div class="frame frame-accent figure-wrap">
+          <img id="flow-img" src="assets/flow-zh-light.svg" alt="从零散单据到可复核的财务月报">
+          <div class="figure-bar">
+            <span data-i18n="flow_caption">纯矢量瑞士蓝图流程图（自动跟随语言与深浅色主题切换）</span>
+            <a id="flow-link" class="btn-chip" href="assets/flow-zh-light.svg" target="_blank" rel="noopener" data-i18n="flow_open">新窗口查看原图 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="prompts">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="prompt_k">02 · AI-NATIVE 接入舱</div>
+          <h2 data-i18n="prompt_h">交给你的 AI 助手直接运行</h2>
+        </div>
+        <div class="frame frame-accent prompt-bay">
+          <div class="tab-row" role="tablist">
+            <button class="tab-btn active" type="button" data-prompt-tab="p1" data-i18n="t1">1. 首次安装与自检</button>
+            <button class="tab-btn" type="button" data-prompt-tab="p2" data-i18n="t2">2. 处理指定月份</button>
+            <button class="tab-btn" type="button" data-prompt-tab="p3" data-i18n="t3">3. 确认本机规则</button>
+          </div>
+          <p class="prompt-meta" id="prompt-meta">先在固定永久目录克隆并用合成样例验证环境与公式</p>
+          <div class="prompt-box" id="prompt-text">请把 https://github.com/yuxuan6426/molly-store-psi 克隆到固定永久目录（Windows 用 D:/StoreLab/molly-store-psi，macOS/Linux 用 ~/StoreLab/molly-store-psi）。检查依赖并运行 node asc.mjs pulse 与 node asc.mjs audit，先告诉我合成样例的自检结果，不要触碰任何真实门店数据。</div>
+          <div class="prompt-footer">
+            <button class="btn-primary" id="copy-prompt" type="button" data-i18n="btn_copy">复制这段指令</button>
+            <span class="copy-status" id="copy-status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="cmp_k">03 · 操作对照与交付物</div>
+          <h2 data-i18n="cmp_h">手工拼表 vs 本机月结 Skill</h2>
+        </div>
+        <div class="grid-2" style="margin-bottom: 16px;">
+          <div class="frame card compare-before">
+            <h3 data-i18n="before_h">手工整理</h3>
+            <ul class="compare-list">
+            <li data-i18n="b0">几十张零散订货单手动拼表，同类货品与退单容易漏看或重复计算</li>
+            <li data-i18n="b1">9 位商品编码粘贴进表格后前导零丢失，跨表核对频繁断开</li>
+            <li data-i18n="b2">7 张财务工作表跨表联动脆弱，调整一行数据容易牵连错行</li>
+            <li data-i18n="b3">每月上新饮品原料或更换包装，下个月仍要重新人工归类</li>
+            </ul>
+          </div>
+          <div class="frame card compare-after">
+            <h3 data-i18n="after_h">使用本机月结 Skill</h3>
+            <ul class="compare-list">
+            <li data-i18n="a0">当月原始单据统一放入一个目录，一句话或一条命令即可生成成套财务表</li>
+            <li data-i18n="a1">严格按真实下单日期切期，完整保留 9 位前导零编码并衔接上期期末</li>
+            <li data-i18n="a2">7 张工作表均带动态联动公式，核对修改后全表自动重算并附差异清单</li>
+            <li data-i18n="a3">新品分类经负责人确认一次后留在本机规则库，下月自动沿用</li>
+            </ul>
+          </div>
+        </div>
+        <div class="frame card">
+          <h3 data-i18n="deliv_h" style="margin-bottom: 14px;">同级产出目录包含哪些成果</h3>
+          <div class="deliverable-grid">
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d0_n">月报表与汇总</div>
+            <p class="deliverable-desc" data-i18n="d0_d">当月营收、成本、费用暂估与毛利汇总，期初、购进、领用、期末自动联动。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d1_n">食品类与物耗类主台账</div>
+            <p class="deliverable-desc" data-i18n="d1_d">原料与包装耗材清晰分账，9 位编码前导零完整保留，盘点新品自动补齐。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d2_n">物料盘点结果</div>
+            <p class="deliverable-desc" data-i18n="d2_d">自动识别并去除重复导出的盘点副本，形成统一的期末实盘基准。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d3_n">分账入库、简报与差异说明</div>
+            <p class="deliverable-desc" data-i18n="d3_d">按订单日期拆分食品与物耗入库表，单列配送费，并附 4 页管理简报与核对清单。</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="dual">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="dual_k">04 · 同店双形态与同系列门店</div>
+          <h2 data-i18n="dual_h">按团队习惯选择形态，三店独立维护</h2>
+        </div>
+        <div class="frame frame-accent dual-card">
+          <div>
+            <div class="dual-tag" data-i18n="sibling_tag">桌面与 Web 工作台</div>
+            <h3 data-i18n="sibling_t" style="margin:0 0 6px;">茉莉奶白月结工作台（Bot）</h3>
+            <p data-i18n="sibling_d" style="margin:0; font-size:14px; color:var(--ink-muted);">同一门店的交互式对话工作台，内置工作文件夹、同日冲突原件保留与版本确认。</p>
+          </div>
+          <div class="controls">
+            <a id="sibling-page-link" class="btn-primary" href="https://yuxuan6426.github.io/molly-psi-bot/" target="_blank" rel="noopener" data-i18n="sibling_btn_page">打开产品页</a>
+            <a class="btn-secondary" href="https://github.com/yuxuan6426/molly-psi-bot" target="_blank" rel="noopener" data-i18n="sibling_btn_repo">查看仓库</a>
+          </div>
+        </div>
+        <div class="grid-3">
+        <a class="frame family-card current" href="https://yuxuan6426.github.io/molly-store-psi/" target="_blank" rel="noopener">
+          <div class="family-slug">molly-store-psi</div>
+          <h3 data-i18n="f0_t" style="margin:0;">茉莉奶白月结 Skill</h3>
+          <p data-i18n="f0_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">把茶饮门店零散的订货单拆分为食品原料与包装耗材，守住 9 位编码前导零，自动核对配送费、盘点差异与跨月结存。</p>
+        </a>
+        <a class="frame family-card" href="https://yuxuan6426.github.io/fandeng-bookstore-psi/" target="_blank" rel="noopener">
+          <div class="family-slug">fandeng-bookstore-psi</div>
+          <h3 data-i18n="f1_t" style="margin:0;">樊登书店月结 Skill</h3>
+          <p data-i18n="f1_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">先去除收银重复销售、对采购做两层分类并高亮疑似错价交由店员核实，再将复核结果、采购退货与库存变动汇总为同一份财务月报。</p>
+        </a>
+        <a class="frame family-card" href="https://yuxuan6426.github.io/paris-baguette-psi/" target="_blank" rel="noopener">
+          <div class="family-slug">paris-baguette-psi</div>
+          <h3 data-i18n="f2_t" style="margin:0;">巴黎贝甜月结 Skill</h3>
+          <p data-i18n="f2_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">严守烘焙门店上月 26 日至本月 25 日跨月账期，自动补全合并日期下的多笔挂账流水，合并食品与物耗双盘点并衔接下期期初。</p>
+        </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_left">© 2026 缪雨轩 (yuxuan6426) · Apache-2.0 开源 · 通用核算方法与合成样例</span>
+      <span data-i18n="footer_right">零真实门店数据 · 本机配置与账本留在本机</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
