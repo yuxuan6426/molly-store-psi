@@ -1,0 +1,11 @@
+{
+  "molly": {
+    "food_code_prefixes": [
+      "DEMO-FOOD-"
+    ],
+    "consumable_code_prefixes": [
+      "DEMO-PAPER-"
+    ],
+    "short_code_prefixes": []
+  }
+}

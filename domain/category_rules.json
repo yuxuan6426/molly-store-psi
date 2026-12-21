@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "molly": {
+    "display_name": "茉莉奶白",
+    "period_mode": "calendar_month",
+    "revenue_label": "奶茶销售",
+    "food_cost_label": "食品",
+    "consumable_cost_label": "物耗",
+    "has_freight_row": true,
+    "expense_items": [
+      {
+        "name": "水费",
+        "default_remark": ""
+      },
+      {
+        "name": "电费",
+        "default_remark": ""
+      },
+      {
+        "name": "电信费",
+        "default_remark": ""
+      },
+      {
+        "name": "工资",
+        "default_remark": ""
+      },
+      {
+        "name": "管理费用-宣传费",
+        "default_remark": ""
+      },
+      {
+        "name": "管理费用-办公费",
+        "default_remark": ""
+      }
+    ],
+    "food_categories": [
+      "奶制品类",
+      "乳制品",
+      "茶叶类",
+      "果汁",
+      "水果",
+      "糖类",
+      "辅料类",
+      "原料类",
+      "食品类"
+    ],
+    "consumable_categories": [
+      "纸杯类",
+      "包装材料",
+      "用品类",
+      "宣传物料",
+      "耗材",
+      "物耗类"
+    ],
+    "food_code_prefixes": [],
+    "consumable_code_prefixes": [],
+    "ambiguous_categories": [
+      "成品套餐"
+    ],
+    "ambiguous_code_prefixes": [],
+    "food_name_keywords": [
+      "茶叶",
+      "牛乳",
+      "牛奶",
+      "乳品",
+      "果茸",
+      "果浆",
+      "糖浆",
+      "可可粉",
+      "豆浆粉",
+      "抹茶粉"
+    ],
+    "consumable_name_keywords": [
+      "杯垫",
+      "搅拌棒",
+      "封口贴",
+      "贴纸",
+      "纸巾",
+      "吸管",
+      "杯套",
+      "纸杯",
+      "包装袋"
+    ],
+    "short_code_prefixes": []
+  }
+}
